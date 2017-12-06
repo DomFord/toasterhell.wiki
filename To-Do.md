@@ -22,4 +22,5 @@ Could have:
 
     Online highscores
     Multiplayer
+    Obstacles
 
